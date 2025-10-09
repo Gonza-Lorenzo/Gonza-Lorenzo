@@ -3,9 +3,7 @@
 <h3 align="center">Desarrollador Full Stack | Estudiante de Ingenieria en Sistemas</h3>
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> Sobre mi
-<p align="left">
-  Soy estudiante de Ingeniería en Sistemas de Información en la UTN, La Plata.
-  Actualmente estoy formandome como Desarrollador Web Full Stack en Fundación Pescar, junto con EducaciónIT.
+
   
   🎓 Soy estudiante de Ingeniería en Sistemas de Información en UTN-FRLP y también actualmente me encuentro en el Programa Centro Pescar Full Stack.  Apasionado de la tecnología, el crecimiento y aprendizaje continuo, lo que me ha llevado a           sumergirme en este mundo. <br>
   🌱  En búsqueda de mis primeras oportunidades laborales en el ámbito IT, con el objetivo de seguir desarrollándome profesionalmente, aportar valor y adquirir nuevas experiencias. <br>
